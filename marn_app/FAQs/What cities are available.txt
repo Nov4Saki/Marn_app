@@ -1,0 +1,49 @@
+Available Cities in Saknny
+===========================
+
+The Saknny platform covers rental apartments across Egypt. Below is the complete
+list of cities currently in our database.
+
+MAJOR CITIES
+-------------
+• Cairo (القاهرة)          — Egypt's capital; the largest selection of listings
+• Giza (الجيزة)            — Adjacent to Cairo; includes 6th of October & Sheikh Zayed
+• Alexandria (الإسكندرية)  — Egypt's second city; Mediterranean coast
+
+UPPER EGYPT
+------------
+• Aswan (أسوان)
+• Asyut (أسيوط)
+• Beni Suef (بني سويف)
+• Fayoum (الفيوم)
+• Luxor (الأقصر)
+• Minya (المنيا)
+• New Valley (الوادي الجديد)
+• Qena (قنا)
+• Sohag (سوهاج)
+
+LOWER EGYPT / DELTA
+--------------------
+• Beheira (البحيرة)
+• Dakahlia (الدقهلية)
+• Damietta (دمياط)
+• Gharbia (الغربية)
+• Ismailia (الإسماعيلية)
+• Kafr Al-Sheikh (كفر الشيخ)
+• Monufia (المنوفية)
+• Port Said (بورسعيد)
+• Qalyubia (القليوبية)
+• Sharqia (الشرقية)
+• Suez (السويس)
+
+COASTAL / TOURISM
+------------------
+• Red Sea (البحر الأحمر)    — Hurghada and surroundings
+• South Sinai (جنوب سيناء)  — Sharm El-Sheikh area
+• Matruh (مطروح)             — North-western coast
+
+NOTES
+------
+• City names are case-insensitive — "CAIRO", "Cairo", and "cairo" all work.
+• Some cities may have limited listings depending on available data.
+• If your city is not listed, the assistant will let you know.

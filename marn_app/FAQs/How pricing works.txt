@@ -1,0 +1,41 @@
+How Pricing Works on Saknny
+============================
+
+All prices on the Saknny platform represent MONTHLY RENTAL prices in
+Egyptian Pounds (EGP).
+
+TYPICAL PRICE RANGES (as of early 2026)
+-----------------------------------------
+These are approximate ranges observed in our dataset:
+
+  City            | Studio          | Apartment (2BR) | Duplex / Penthouse
+  ----------------|-----------------|-----------------|--------------------
+  Cairo           | 3,000–15,000    | 5,000–25,000    | 15,000–80,000+
+  Giza            | 3,000–12,000    | 4,000–20,000    | 10,000–60,000+
+  Alexandria      | 1,500–10,000    | 3,000–18,000    | 8,000–40,000+
+  Red Sea         | 2,000–8,000     | 5,000–20,000    | 10,000–35,000+
+  Other cities    | 500–5,000       | 1,000–10,000    | varies
+
+FACTORS THAT AFFECT PRICE
+---------------------------
+• Location / Region — prime areas (e.g. New Cairo, Sheikh Zayed) cost more
+• Size (m²)         — larger units cost more
+• Number of bedrooms / bathrooms
+• Furnished vs. unfurnished — furnished units typically cost 20–50% more
+• Floor / Level     — ground floor and top-floor penthouses may vary
+• Property type     — penthouse > duplex > apartment > studio (generally)
+
+HOW TO SET A BUDGET
+--------------------
+When telling the assistant your budget, state the MONTHLY rent you can pay.
+Example: "My budget is 8,000 EGP per month"
+
+The recommendation engine will find apartments close to your stated price.
+It does NOT hard-cut at your budget — it finds the closest matches, so results
+slightly above or below your target may appear.
+
+NOTE ON DATA ACCURACY
+---------------------
+Prices in the database were collected from online listings and may not reflect
+current market rates exactly. Always verify the price directly with the landlord
+before making any decisions.

@@ -1,0 +1,44 @@
+Furnished vs Unfurnished Apartments
+=====================================
+
+When searching on Saknny you can filter by whether an apartment comes furnished
+or unfurnished. Here is what each means and how to decide.
+
+FURNISHED (مجهز / مفروش)
+--------------------------
+A furnished apartment comes with essential furniture and appliances already
+installed. This typically includes:
+
+  ✔ Beds and bedroom wardrobes
+  ✔ Living room sofa and coffee table
+  ✔ Dining table and chairs
+  ✔ Kitchen appliances (refrigerator, stove/oven, sometimes washing machine)
+  ✔ Air conditioning units
+  ✔ Sometimes: curtains, lighting fixtures, water heater
+
+WHO SHOULD CHOOSE FURNISHED?
+• Students and young professionals moving to a new city
+• Expatriates on short to medium-term contracts
+• Anyone who wants to move in immediately without buying furniture
+
+UNFURNISHED (غير مجهز / غير مفروش)
+-------------------------------------
+An unfurnished apartment has bare rooms — walls, floors, and built-in fixtures
+(kitchen cabinets, sometimes AC brackets) but no furniture.
+
+WHO SHOULD CHOOSE UNFURNISHED?
+• Families who already own furniture
+• Long-term renters who want to personalise their space
+• Those looking for lower monthly rent (unfurnished is typically 20–50% cheaper)
+
+PRICE DIFFERENCE
+-----------------
+In Cairo and Giza, furnished apartments typically cost 20–50% more per month
+than equivalent unfurnished ones. In Alexandria and coastal cities the premium
+can be lower.
+
+HOW TO FILTER
+--------------
+Tell the assistant: "I want a furnished apartment" or "unfurnished only" and
+it will filter results accordingly. If you don't specify, it will show you the
+closest matches regardless of furnishing status.

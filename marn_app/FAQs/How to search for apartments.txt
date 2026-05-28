@@ -1,0 +1,37 @@
+How to Search for Apartments on Saknny
+=======================================
+
+Saknny's AI chatbot makes finding an apartment simple — just describe what you
+need in plain language and the assistant will search for you.
+
+WHAT YOU CAN SPECIFY
+---------------------
+You can give the assistant any combination of the following details:
+
+• City           — e.g. "Cairo", "Giza", "Alexandria", "Red Sea"
+• Type           — apartment, studio, duplex, or penthouse
+• Budget         — your target monthly rent in Egyptian Pounds (EGP)
+• Size           — the area you need in square metres (m²)
+• Bedrooms       — how many bedrooms you need
+• Bathrooms      — how many bathrooms you need
+• Furnished      — whether you want a furnished or unfurnished unit
+
+You do NOT need to provide all details. The assistant will search with whatever
+information you share. The more detail you give, the more accurate the results.
+
+EXAMPLE CONVERSATIONS
+----------------------
+• "I'm looking for a 2-bedroom apartment in Cairo with a budget of 10,000 EGP"
+• "Show me furnished studios in Alexandria"
+• "Find me a penthouse in Giza with at least 3 bedrooms"
+• "What apartments are available in the Red Sea region under 15,000 EGP?"
+
+REFINING YOUR SEARCH
+---------------------
+After the assistant shows results, you can ask it to refine them:
+• "Can you show me cheaper options?"
+• "Filter to only furnished apartments"
+• "Show me 10 results instead of 5"
+
+The assistant remembers the conversation context, so you can keep narrowing
+down your search naturally.

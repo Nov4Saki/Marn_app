@@ -1,0 +1,46 @@
+Apartment Types Explained
+==========================
+
+Saknny's database includes four property types. Here is what each one means:
+
+APARTMENT (شقة)
+----------------
+The most common type. A standard residential unit within a multi-storey building.
+• Typically has 1–4 bedrooms
+• Shared building entrance and stairwell / elevator
+• Suitable for families and individuals
+• Most abundant type in the database
+
+STUDIO (استوديو)
+-----------------
+A compact, self-contained unit where the living area, sleeping area, and
+kitchenette are all in one open space (with a separate bathroom).
+• Usually 30–100 m²
+• Ideal for students or single professionals
+• Typically cheaper than standard apartments
+• Common in Alexandria, Cairo (Maadi, Heliopolis), and Red Sea resorts
+
+DUPLEX (دوبلكس)
+----------------
+A two-floor unit within a building, connected by an internal staircase.
+• Larger living space — usually 150–300+ m²
+• Often has the living areas on one floor and bedrooms on another
+• More privacy than a standard apartment
+• Higher price point
+
+PENTHOUSE (بنتهاوس)
+---------------------
+A luxury apartment occupying the top floor (or top two floors) of a building.
+• Panoramic views and often private roof terraces
+• Premium finishing and large area
+• Usually 200–400+ m²
+• Highest price tier on the platform
+
+HOW TO SPECIFY A TYPE
+-----------------------
+When chatting with the assistant, use any of these words and the assistant
+will understand:
+• "apartment" / "flat" / "شقة"
+• "studio" / "استوديو"
+• "duplex" / "دوبلكس"
+• "penthouse" / "بنتهاوس"
